@@ -1,0 +1,29 @@
+{
+  "name": "claude-usage-tracker-example",
+  "version": "1.0.0",
+  "description": "Programmatic access to Claude API and Claude.ai subscription usage data",
+  "main": "lib/claude-usage-tracker.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx example-usage.ts",
+    "build": "tsc",
+    "check-api-usage": "node lib/example-usage.js",
+    "check-subscription": "tsx fetch-claude-usage.ts",
+    "examples": "tsx example-claude-ai-usage.ts",
+    "example:1": "tsx example-claude-ai-usage.ts 1",
+    "example:2": "tsx example-claude-ai-usage.ts 2",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "dotenv": "^16.3.1",
+    "playwright": "^1.40.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.39",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
